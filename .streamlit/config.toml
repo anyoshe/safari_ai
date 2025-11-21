@@ -1,0 +1,11 @@
+[server]
+# Disable auto-reload on file save to reduce inotify watchers
+runOnSave = false
+# Force port 8501
+port = 8501
+# Set address to localhost
+headless = true
+
+[client]
+# Show toolbar and other UI elements
+showSidebarNavigation = true

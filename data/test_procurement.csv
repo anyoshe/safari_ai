@@ -1,0 +1,5 @@
+vendor_name,item,bid_price,tax_compliant,documents_complete
+Vendor A,equipment,120000,True,True
+Vendor B,supplies,5000,False,True
+Vendor C,furniture,20000,True,False
+Vendor D,technology,50000,True,True

@@ -1,0 +1,3 @@
+tender_id,item,project_name,amount,bid_price,tax_compliant,documents_complete,project_code,tender_location,geolocation_match,ppra_rate,inflate
+1,Project A,School Construction,1000000,950000,True,True,EDU001,Nairobi,True,1000000,0
+2,Project B,Road Rehabilitation,2000000,2100000,True,True,INF002,Mombasa,True,2000000,0

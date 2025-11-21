@@ -1,0 +1,6 @@
+staff_id,date,purpose,invoice_number,claimed_amount,destination
+EMP001,2024-11-15,Conference,ETM-2024-001,5000,Nairobi
+EMP001,2024-11-15,Conference,ETM-2024-002,5000,Nairobi
+EMP002,2024-11-14,Meeting,INVALID-001,3000,Mombasa
+EMP003,2024-11-15,Travel,ETM-2024-003,8000,Kisumu
+EMP003,2024-11-16,Travel,ETM-2024-004,12000,Nakuru
