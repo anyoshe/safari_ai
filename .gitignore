@@ -1,0 +1,56 @@
+# -----------------------------
+# Python / FastAPI / Streamlit
+# -----------------------------
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+logs/
+
+# Jupyter notebooks checkpoints (if any)
+.ipynb_checkpoints/
+
+# Compiled C extensions
+*.so
+
+# Environment/config
+.env
+*.env
+
+# Uploaded files
+uploads/
+data/uploads/
+
+# FastAPI cache
+.cache/
+
