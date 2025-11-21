@@ -46,6 +46,7 @@ logs/
 # Environment/config
 .env
 *.env
+.env.example
 
 # Uploaded files
 uploads/
