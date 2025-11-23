@@ -107,11 +107,11 @@ with st.sidebar:
     - Use **session persistence**: Your conversation is remembered
     """)
     
-    st.markdown("### 🔗 Quick Links")
-    st.markdown(f"- [Budget Analyzer](/1_Budget_Analyzer)")
-    st.markdown(f"- [Procurement Hub](/2_Procurement_Hub)")
-    st.markdown(f"- [Expense Guardian](/3_Expense_Guardian)")
-    st.markdown(f"- [Cross-Channel Analysis](/4_Cross_Channel)")
+    # st.markdown("### 🔗 Quick Links")
+    # st.markdown(f"- [Budget Analyzer](/1_Budget_Analyzer)")
+    # st.markdown(f"- [Procurement Hub](/2_Procurement_Hub)")
+    # st.markdown(f"- [Expense Guardian](/3_Expense_Guardian)")
+    # st.markdown(f"- [Cross-Channel Analysis](/4_Cross_Channel)")
     
     # Clear chat button
     if st.button("🗑️ Clear Chat History"):
